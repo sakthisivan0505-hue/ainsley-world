@@ -12,16 +12,15 @@ export default {
     { title: "Your kindness", text: "You notice the small things, and it shows." },
     { title: "Your presence", text: "Some people are simply easy to feel good around. You're one of them." },
     { title: "Your spark", text: "There's a brightness in you that doesn't need to try." },
-    { title: "Just you", text: "Not a single thing about you needs to be improved." },
+    { title: "Just you", text: "Not a single thing about you needs to be improved.Don't be afraid to show your weired side to me,I'll gladly match it and be weired too" },
   ],
 
   things: [
-    { icon: "🎵", title: "Favourite song", fact: "Write her favourite song here." },
-    { icon: "🍓", title: "Favourite treat", fact: "Write her favourite snack or dessert here." },
-    { icon: "🌸", title: "Favourite flower", fact: "Write it here. (Is it a daisy? A sunflower?)" },
-    { icon: "🎬", title: "Favourite film", fact: "Write her favourite film or show here." },
-    { icon: "✨", title: "Fun fact", fact: "Write something fun only you would notice about her." },
-    { icon: "☁️", title: "A perfect day", fact: "Write what her perfect day looks like." },
+    { icon: "🎵", title: "Favourite song", fact: "Coming up roses." },
+    { icon: "🍓", title: "Favourite treat", fact: "Momos,Blackcurrent." },
+    { icon: "🌸", title: "Favourite flower", fact: "Lilies,Lotus)" },
+    { icon: "✨", title: "Fun fact", fact: "We have quite a few things in common-Anime,drawing,Neymar,Cats and dogs,its funny how we can connect over so many little things." },
+    { icon: "☁️", title: "A perfect day", fact: "You're Perfect day.Sleep all day,Work all night and confuse your body clock." },
   ],
 
   thisOrThat: [
@@ -44,32 +43,37 @@ export default {
 
   songs: [
     // answer = position of the correct option, starting from 0
-    { clue: "Replace with a clue about a song (no lyrics, just a hint!)", options: ["Song A", "Song B", "Song C"], answer: 0 },
-    { clue: "Replace with another clue.", options: ["Song D", "Song E", "Song F"], answer: 1 },
+    { clue: "Guess the song(his song has a beautiful, dreamy feeling. It's the song chosen as the soundtrack for someone's little world. Can you guess it?"!)", options: ["🌻 A. Golden", "💙 B. Coming Up Roses", "⭐ C. As It Was"], answer: 0 },
+    { clue: "Guess the artist.", options: ["A. Shawn Mendes", "B. Harry Styles", "- C. Charlie Puth"], answer: 2 },
   ],
 
   letters: [
-    { title: "Open when you need a smile", text: "Write a short, light message here." },
-    { title: "Open when you're having a long day", text: "Write something comforting here." },
-    { title: "Open when you want to know something true", text: "Write something sincere here." },
-    { title: "Open last", text: "Write a gentle closing message here." },
+    { title: "Open when you need a smile", text: "I could wish one beautiful thing for you, it would be that yIf ou see yourself through the eyes of everyone who genuinely appreciates you.." },
+    { title: "Open when you're having a long day", text: "You don't have to be perfect, pretend or change a thing to be someone worth appreciating.." },
+    { title: "Open when you want to know something true", text: "You became special to me without even trying. I genuinely care about your happiness, and I'll always be grateful that I got to know you. 💙." },
+    { title: "Open last", text: Take care of yourself, Ainsley. Keep smiling, keep shining, and never forget how special you are. Wherever life takes us, I hope it brings you endless happiness. 💙." },
   ],
 
   // Text-only memories. Dates and descriptions are yours to write.
   memories: [
-    { date: "Add a date", title: "A moment I remember", text: "Describe it here." },
-    { date: "Add a date", title: "Something that made me smile", text: "Describe it here." },
-    { date: "Add a date", title: "A little thing you probably forgot", text: "Describe it here." },
+    { date: "13.09.2026", title: "A moment I remember", text: "I'll always remember the day we first met in Chennai. From shopping together and eating pani puri, every little moment was special. It might have been an ordinary day to you, but it's one of my favourite memories. I wish I could relive that day once more. 💙." },
+    { date: "21.10.2026", title: "Something that made me smile", text: "I'll never forget you calling me "Sakthi CEO" just to tease me. 😂 It's such a little thing, but every time I remember it, it brings a smile to my face. 💙." },
+    { date: "13.09.2026", title: "“A Little Moment I’ll Always Remember” 💙", text: "me painting your nails." },
   ],
 
-  surprise: "Write your hidden surprise message here. Something small, sweet and honest.",
+  surprise: "Here's a little reminder that you're appreciated more than you probably realise. I hope life gives you countless reasons to smile, beautiful memories to look back on, and happiness in the smallest moments. Keep being you, Ainsley. 💙.",
 
   finalLetter: [
     "Ainsley,",
-    "You already know how I feel, so I won't make this heavy. I just wanted to make something that says thank you for being you.",
-    "Whatever you answer below, this little world stays yours, and nothing about it changes.",
+    "I hope life always gives you a thousand reasons to smile.
+Never lose that beautiful spark in you, your craziness, and the little things that make you who you are.
+I hope you achieve everything you've ever dreamed of and find happiness in even the smallest moments.
+Keep laughing, keep teasing people, and keep being your wonderfully imperfect self.
+I'm grateful for every little memory we've shared.
+If I ever cross your mind, I hope it brings a smile to your face, just like you bring one to mine.
+You deserve all the happiness in the world. ❤️.",
   ],
-  question: "Would you like to go on a date with me sometime?",
+  question: "Would you like to go out with me sometime?",
   yesReply: "That made my whole day. No rush, no pressure. We'll figure out something lovely together. 🌼",
   noReply: "Thank you for being honest. That's completely okay, and I appreciate you. I'm glad you're in my world, whichever way. 💙",
 }
